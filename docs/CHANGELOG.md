@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/Alpha018/nestjs-redisom/compare/v2.0.0...v2.0.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **docs:** restore the README footer and move the standardized footer to the wiki ([8e58846](https://github.com/Alpha018/nestjs-redisom/commit/8e588468383e45ca89585700cb998f7c889e5772))
+
 # [2.0.0](https://github.com/Alpha018/nestjs-redisom/compare/v1.2.0...v2.0.0) (2026-10-24)
 
 

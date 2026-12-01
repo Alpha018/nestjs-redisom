@@ -298,14 +298,10 @@ When you use `@Prop({ indexed: true })`, Redis OM creates an **Inverted Index**.
 
 ## Resources
 
-Check out a few resources that may come in handy when working with NestJS:
-
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-
-## Support
-
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+- [NestJS Documentation](https://docs.nestjs.com): learn more about the framework.
+- [NestJS Devtools](https://devtools.nestjs.com): visualize your application graph in real time.
+- [npm package](https://www.npmjs.com/package/@alpha018/nestjs-redisom)
+- [Report an issue](https://github.com/Alpha018/nestjs-redisom/issues)
 
 ## Stay in touch
 
@@ -313,4 +309,8 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 
 ## License
 
-NestJS RedisOM is [MIT licensed](LICENSE).
+This project is [MIT licensed](LICENSE).
+
+---
+
+*For YLP — with gratitude, and with scars that also teach.*
